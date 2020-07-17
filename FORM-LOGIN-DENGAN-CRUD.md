@@ -55,6 +55,7 @@
 14. Kemudian kita akan mencoba menambahkan data, perhatikanlah gambar dibawah ini
 
 ![image](https://user-images.githubusercontent.com/62318131/87770655-7fc4e780-c849-11ea-80c6-37028bcfdd01.png)
+
 ![image](https://user-images.githubusercontent.com/62318131/87770670-84899b80-c849-11ea-984d-b7795558f610.png)
 
 15. berikut adalah tampilan ketika kita telah menambahkan data
