@@ -46,7 +46,7 @@
 
 12. Berikut adalah percobaan dengan menginputkan email dan password, lalu klik tombol login
 
-![image](https://user-images.githubusercontent.com/62318131/87770638-776cac80-c849-11ea-81a4-e936b8d6624c.png
+![image](https://user-images.githubusercontent.com/62318131/87770638-776cac80-c849-11ea-81a4-e936b8d6624c.png)
 
 13. Tampilan setelah klik tombil login seperti pada gambar di bawah ini 
 
